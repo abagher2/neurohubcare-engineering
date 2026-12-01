@@ -1,4 +1,5 @@
 import React from 'react';
+import Link from 'next/link';
 import { Logo } from './Logo';
 import { ExternalLink } from 'lucide-react';
 import styles from './SiteNavigation.module.css';
@@ -23,13 +24,13 @@ export function SiteHeader() {
       }}
     >
       <div className={styles.logo}>
-        <a href="/" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', textDecoration: 'none' }}>
+        <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', textDecoration: 'none' }}>
           <Logo size="lg" withText={true} />
-        </a>
+        </Link>
       </div>
       
-      <nav className={`${styles.nav} nav-links`} style={{ display: 'flex', gap: '1.75rem', alignItems: 'center' }}>
-        <a 
+      <nav aria-label="Primary" className={`${styles.nav} nav-links`} style={{ display: 'flex', gap: '1.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
+        <Link 
           href="/architecture" 
           className={styles.navLink} 
           style={{ 
@@ -40,9 +41,29 @@ export function SiteHeader() {
           }}
         >
           Architecture
+        </Link>
+        <a 
+          href="https://www.youtube.com/@NeuroHub-care" 
+          target="_blank"
+          rel="noopener noreferrer"
+          className={styles.navLink} 
+          style={{ 
+            textDecoration: 'none',
+            fontSize: '0.9rem',
+            fontWeight: 500,
+            color: 'var(--slate-600, #475569)',
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '0.3rem'
+          }}
+        >
+          <span>YouTube Guides</span>
+          <ExternalLink size={13} aria-hidden="true" />
         </a>
         <a 
           href={mainSiteUrl} 
+          target="_blank"
+          rel="noopener noreferrer"
           className={styles.navLink}
           style={{ 
             textDecoration: 'none', 
@@ -60,7 +81,7 @@ export function SiteHeader() {
           }}
         >
           <span>NeuroHub App</span>
-          <ExternalLink size={14} />
+          <ExternalLink size={14} aria-hidden="true" />
         </a>
       </nav>
     </header>

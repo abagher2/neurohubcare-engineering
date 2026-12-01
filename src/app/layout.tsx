@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "../components/SiteHeader";
+import { SiteFooter } from "../components/SiteFooter";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -71,16 +72,33 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const organizationJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'NeuroHub',
+    url: 'https://neurohubcare.com',
+    sameAs: [
+      'https://blog.neurohubcare.com',
+      'https://www.youtube.com/@NeuroHub-care',
+      'https://linkedin.com/company/neurohubcare',
+    ],
+  };
+
   return (
     <html lang="en" className={`${inter.variable}`} style={{ colorScheme: 'light' }}>
       <head>
         <link rel="alternate" type="application/rss+xml" title="NeuroHub Engineering RSS Feed" href="/rss.xml" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
       </head>
       <body style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', margin: 0, background: 'var(--background, #f1f5f9)', color: 'var(--text-main, #0f172a)', fontFamily: 'var(--font-inter, sans-serif)' }}>
         <SiteHeader />
         <main style={{ flex: '1 0 auto', padding: '2rem' }}>
           {children}
         </main>
+        <SiteFooter />
       </body>
     </html>
   );

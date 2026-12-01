@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Search, X, Calendar, Tag, BookOpen } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Search, X, Calendar, Tag, BookOpen, PlayCircle, ExternalLink } from 'lucide-react';
 
 export interface MonthFacet {
   key: string;
@@ -331,6 +331,54 @@ export function BlogSidebar({
             );
           })}
         </div>
+      </div>
+
+      {/* Video Guides Callout */}
+      <div
+        style={{
+          background: '#ffffff',
+          padding: '1.15rem',
+          borderRadius: '12px',
+          border: '1px solid var(--surface-border, #e2e8f0)',
+          boxShadow: '0 1px 3px 0 rgba(0, 0, 0, 0.03)',
+        }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.4rem',
+            color: 'var(--primary, #6366f1)',
+            fontSize: '0.75rem',
+            fontWeight: 700,
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            marginBottom: '0.45rem',
+          }}
+        >
+          <PlayCircle size={14} aria-hidden="true" />
+          <span>Video Guides</span>
+        </div>
+        <p style={{ fontSize: '0.825rem', color: 'var(--slate-600, #475569)', lineHeight: 1.5, margin: '0 0 0.75rem 0' }}>
+          60-second guides on California Regional Center IPPs, IHSS Medi-Cal rules, SDP budgets, and FMS billing.
+        </p>
+        <a
+          href="https://www.youtube.com/@NeuroHub-care"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '0.35rem',
+            fontSize: '0.825rem',
+            fontWeight: 600,
+            color: 'var(--primary, #6366f1)',
+            textDecoration: 'none',
+          }}
+        >
+          <span>Watch on YouTube</span>
+          <ExternalLink size={13} aria-hidden="true" />
+        </a>
       </div>
     </aside>
   );

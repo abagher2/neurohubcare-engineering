@@ -131,7 +131,12 @@ export default async function PostPage(props: PageProps) {
     publisher: {
       '@type': 'Organization',
       name: 'NeuroHub',
-      url: 'https://blog.neurohubcare.com',
+      url: 'https://neurohubcare.com',
+      sameAs: [
+        'https://blog.neurohubcare.com',
+        'https://www.youtube.com/@NeuroHub-care',
+        'https://linkedin.com/company/neurohubcare',
+      ],
       logo: {
         '@type': 'ImageObject',
         url: 'https://blog.neurohubcare.com/next.svg',
@@ -197,7 +202,15 @@ export default async function PostPage(props: PageProps) {
                 ['regional center', 'sdp', 'care navigation', 'product launch', 'ga release', 'reimbursements', 'fms'].includes(t.toLowerCase())
               ) ? (
                 <>
-                  <strong style={{ color: 'var(--slate-900, #0f172a)' }}>About NeuroHub:</strong> NeuroHub provides practical information, organization, and compliance support for families, Independent Facilitators, and providers navigating California&apos;s Regional Center system and Self-Determination Program (SDP)—turning months of bumpy bureaucracy into structured, audit-ready workflows.
+                  <strong style={{ color: 'var(--slate-900, #0f172a)' }}>About NeuroHub:</strong> NeuroHub provides practical information, organization, and compliance support for families, Independent Facilitators, and providers navigating California&apos;s Regional Center system and Self-Determination Program (SDP)—turning months of bumpy bureaucracy into structured, audit-ready workflows.{' '}
+                  <a
+                    href="https://www.youtube.com/@NeuroHub-care"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ color: 'var(--primary, #6366f1)', fontWeight: 600, textDecoration: 'underline' }}
+                  >
+                    Watch our 60-second California IPP, IHSS &amp; SDP video guides on YouTube &rarr;
+                  </a>
                 </>
               ) : (
                 <>
