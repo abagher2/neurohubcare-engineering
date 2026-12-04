@@ -5,9 +5,16 @@
     <link>https://blog.neurohubcare.com</link>
     <description>Chronicles of building the AI-native operating system for neurodiversity care.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 01:42:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:33:38 GMT</lastBuildDate>
     <atom:link href="https://blog.neurohubcare.com/rss.xml" rel="self" type="application/rss+xml" />
     
+    <item>
+      <title><![CDATA[This Week on NeuroHub: Background Document Processing, Mobile Receipt Polish, Video Guides, and Care Team Statements]]></title>
+      <link>https://blog.neurohubcare.com/2026-12-04-neurohub-invoice-adjustments-statements-recurring-billing-and-mobile-polish</link>
+      <guid isPermaLink="true">https://blog.neurohubcare.com/2026-12-04-neurohub-invoice-adjustments-statements-recurring-billing-and-mobile-polish</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[A look at this week's updates across NeuroHub: smoother background processing for multi-page IPPs and receipts, mobile table readability fixes, short Regional Center and SDP video walkthroughs, and new provider tools for client account statements, invoice adjustments, and recurring schedules.]]></description>
+    </item>
     <item>
       <title><![CDATA[This Week on NeuroHub: Mobile Receipt Capture Without an IPP, Invoice Emailing, Payments & Aging, and CSV Caseload Import]]></title>
       <link>https://blog.neurohubcare.com/2026-11-29-neurohub-mobile-receipts-payments-aging-and-csv-import</link>
